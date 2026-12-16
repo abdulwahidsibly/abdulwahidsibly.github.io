@@ -119,7 +119,7 @@ section h2 { font-family: var(--display); font-weight: 700; font-size: 34px; lin
 .skill-card { flex: 1 1 300px; background: var(--panel); padding: 28px 26px; border-left: 2px solid transparent; transition: border-color 0.25s ease, background 0.25s ease; }
 .skill-card:hover { border-left-color: var(--blue); background: var(--panel-2); }
 .skill-card h3 { font-family: var(--display); font-weight: 600; font-size: 16.5px; margin-bottom: 18px; }
-.skill-card ul { list-: none; }
+.skill-card ul { list-style: none; }
 .skill-card li { color: var(--steel); margin-bottom: 9px; font-size: 13.8px; padding-left: 14px; position: relative; }
 .skill-card li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 1px; background: var(--steel-dim); }
 
@@ -193,7 +193,7 @@ section h2 { font-family: var(--display); font-weight: 700; font-size: 34px; lin
 .experience-columns { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .experience-column { border-top: 1px solid var(--line); padding-top: 18px; }
 .experience-column h4 { font-family: var(--mono); font-size: 11.5px; margin-bottom: 14px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--blue); }
-.experience-column ul { list-: none; }
+.experience-column ul { list-style: none; }
 .experience-column li { color: var(--steel); font-size: 13.6px; margin-bottom: 9px; padding-left: 14px; position: relative; }
 .experience-column li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 1px; background: var(--steel-dim); }
 .experience-card + .experience-card { margin-top: 24px; }
@@ -227,7 +227,7 @@ section h2 { font-family: var(--display); font-weight: 700; font-size: 34px; lin
 .case-study-content h2 { font-family: var(--display); font-weight: 700; font-size: 30px; margin-bottom: 20px; }
 .case-study-content p { color: var(--steel); font-size: 15px; margin-bottom: 18px; }
 .case-study-content h4 { font-family: var(--mono); font-size: 11.5px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--blue); margin-top: 30px; margin-bottom: 12px; }
-.case-study-content ul { list-: none; }
+.case-study-content ul { list-style: none; }
 .case-study-content li { color: var(--steel); font-size: 14px; margin-bottom: 9px; padding-left: 14px; position: relative; }
 .case-study-content li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 1px; background: var(--steel-dim); }
 .case-study-close { position: absolute; top: 18px; right: 18px; width: 34px; height: 34px; border: 1px solid var(--line-strong); background: transparent; color: var(--paper); font-size: 18px; cursor: pointer; transition: 0.2s ease; }
@@ -278,7 +278,8 @@ footer { padding: 28px 0; color: var(--steel-dim); font-family: var(--mono); fon
     .spec-row .spec-leader { display: none; }
     .cert-badge img { width: 68px; }
 }
-    /* ===== CERTIFICATE LINKS: same layout in every card on phones ===== */
+
+/* ===== CERTIFICATE LINKS: same layout in every card on phones ===== */
 @media (max-width: 600px) {
     .research-links {
         flex-direction: column;
@@ -296,7 +297,7 @@ footer { padding: 28px 0; color: var(--steel-dim); font-family: var(--mono); fon
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
-</>
+</style>
 </head>
 
 <body>
@@ -889,8 +890,7 @@ footer { padding: 28px 0; color: var(--steel-dim); font-family: var(--mono); fon
 
         <div class="research-stack">
 
-            <!-- CSWP (badge on the right of the title)
-                 NOTE: your CSWP files are in the lowercase "certificates" folder -->
+            <!-- CSWP -->
             <div class="research-card dwg-frame">
 
                 <div class="cert-head">
@@ -907,8 +907,9 @@ footer { padding: 28px 0; color: var(--steel-dim); font-family: var(--mono); fon
                 </p>
 
                 <div class="research-links">
-                    <!-- TODO: replace [VERIFY-LINK] with your CSWP verification URL -->
-                    <a href="[VERIFY-LINK]" class="research-link" target="_blank" rel="noopener noreferrer">Verify Certificate →</a>
+                    <!-- TODO: add your CSWP verification link here, for example:
+                    <a href="YOUR-CSWP-VERIFY-URL" class="research-link" target="_blank" rel="noopener noreferrer">Verify Certificate →</a>
+                    -->
 
                     <a href="certificates/cswp.jpg" class="research-link"
                        onclick="openCertificate(event, this, 'Certified SOLIDWORKS Professional (CSWP)')">View Certificate Image →</a>
@@ -923,23 +924,28 @@ footer { padding: 28px 0; color: var(--steel-dim); font-family: var(--mono); fon
             </div>
 
             <!-- CSWA -->
-            <div class="cert-head">
+            <div class="research-card dwg-frame">
+
+                <div class="cert-head">
                     <h3>Certified SOLIDWORKS Associate (CSWA)</h3>
                     <div class="cert-badge">
                         <img src="certificates/cswa-badge.png" alt="CSWA certification badge">
                     </div>
                 </div>
+
                 <p>
                     Professional certification in SOLIDWORKS CAD, validating core skills in
                     part modeling, assemblies and engineering drawings. Issued November 2026.
                     Credential ID: C-AU5W2S6DMN
                 </p>
+
                 <div class="research-links">
                     <a href="https://cv.virtualtester.com/qr/?b=SLDWRKS&i=C-AU5W2S6DMN" class="research-link" target="_blank" rel="noopener noreferrer">Verify Certificate →</a>
-                    
+
                     <a href="Certificates/cswa.jpg" class="research-link"
                        onclick="openCertificate(event, this, 'Certified SOLIDWORKS Associate (CSWA)')">View Certificate Image →</a>
                 </div>
+
                 <div class="tags">
                     <span class="tag">SolidWorks</span>
                     <span class="tag">CSWA</span>
@@ -965,7 +971,7 @@ footer { padding: 28px 0; color: var(--steel-dim); font-family: var(--mono); fon
 </section>
 
 <!-- ================= CONTACT ================= -->
-<section id="contact" ="border-bottom: none;">
+<section id="contact" style="border-bottom: none;">
     <div class="container">
         <div class="sheet-tag">Sheet 08 <span>/ 08 — Contact</span></div>
         <h2>Get In Touch</h2>
