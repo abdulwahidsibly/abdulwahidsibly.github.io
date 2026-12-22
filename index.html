@@ -277,15 +277,8 @@ footer { padding: 28px 0; color: var(--steel-dim); font-family: var(--mono); fon
     .spec-row .spec-value { max-width: 100%; text-align: left; flex-basis: 100%; }
     .spec-row .spec-leader { display: none; }
     .cert-badge img { width: 68px; }
-}
-
-/* ===== CERTIFICATE LINKS: same layout in every card on phones ===== */
-@media (max-width: 600px) {
-    .research-links {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 14px;
-    }
+    /* certificate links: same stacked layout in every card on phones */
+    .research-links { flex-direction: column; align-items: flex-start; gap: 14px; }
 }
 @media (max-width: 768px) {
     .contact-links { display: grid; grid-template-columns: repeat(2, 130px); justify-content: center; gap: 10px; }
@@ -411,23 +404,21 @@ footer { padding: 28px 0; color: var(--steel-dim); font-family: var(--mono); fon
 
             <!-- CSWP -->
             <div class="research-card dwg-frame">
-
                 <div class="cert-head">
                     <div class="cert-info">
                         <h3>Certified SOLIDWORKS Professional (CSWP)</h3>
                         <p>Issued Dec 2026. Credential ID: C-S7EXPHAM5G</p>
                         <div class="research-links">
-                    <a href="https://cv.virtualtester.com/qr/?b=SLDWRKS&i=C-S7EXPHAM5G" class="research-link" target="_blank" rel="noopener noreferrer">Verify Certificate →</a>
-
-                    <a href="certificates/cswp.jpg" class="research-link"
-                       onclick="openCertificate(event, this, 'Certified SOLIDWORKS Professional (CSWP)')">View Certificate Image →</a>
-                </div>
+                            <a href="https://cv.virtualtester.com/qr/?b=SLDWRKS&i=C-S7EXPHAM5G" class="research-link" target="_blank" rel="noopener noreferrer">Verify Certificate →</a>
+                            <a href="certificates/cswp.jpg" class="research-link"
+                               onclick="openCertificate(event, this, 'Certified SOLIDWORKS Professional (CSWP)')">View Certificate Image →</a>
+                        </div>
                         <div class="tags">
-                    <span class="tag">SolidWorks</span>
-                    <span class="tag">CSWP</span>
-                    <span class="tag">Advanced CAD</span>
-                    <span class="tag">Dassault Systèmes</span>
-                </div>
+                            <span class="tag">SolidWorks</span>
+                            <span class="tag">CSWP</span>
+                            <span class="tag">Advanced CAD</span>
+                            <span class="tag">Dassault Systèmes</span>
+                        </div>
                     </div>
                     <div class="cert-badge">
                         <img src="certificates/cswp-badge.png" alt="CSWP certification badge">
@@ -437,24 +428,21 @@ footer { padding: 28px 0; color: var(--steel-dim); font-family: var(--mono); fon
 
             <!-- CSWA -->
             <div class="research-card dwg-frame">
-
                 <div class="cert-head">
                     <div class="cert-info">
                         <h3>Certified SOLIDWORKS Associate (CSWA)</h3>
-                        <p>Issued November 2026.
-                    Credential ID: C-AU5W2S6DMN</p>
+                        <p>Issued November 2026. Credential ID: C-AU5W2S6DMN</p>
                         <div class="research-links">
-                    <a href="https://cv.virtualtester.com/qr/?b=SLDWRKS&i=C-AU5W2S6DMN" class="research-link" target="_blank" rel="noopener noreferrer">Verify Certificate →</a>
-
-                    <a href="certificates/cswa.jpg" class="research-link"
-                       onclick="openCertificate(event, this, 'Certified SOLIDWORKS Associate (CSWA)')">View Certificate Image →</a>
-                </div>
+                            <a href="https://cv.virtualtester.com/qr/?b=SLDWRKS&i=C-AU5W2S6DMN" class="research-link" target="_blank" rel="noopener noreferrer">Verify Certificate →</a>
+                            <a href="certificates/cswa.jpg" class="research-link"
+                               onclick="openCertificate(event, this, 'Certified SOLIDWORKS Associate (CSWA)')">View Certificate Image →</a>
+                        </div>
                         <div class="tags">
-                    <span class="tag">SolidWorks</span>
-                    <span class="tag">CSWA</span>
-                    <span class="tag">CAD Modeling</span>
-                    <span class="tag">Dassault Systèmes</span>
-                </div>
+                            <span class="tag">SolidWorks</span>
+                            <span class="tag">CSWA</span>
+                            <span class="tag">CAD Modeling</span>
+                            <span class="tag">Dassault Systèmes</span>
+                        </div>
                     </div>
                     <div class="cert-badge">
                         <img src="certificates/cswa-badge.png" alt="CSWA certification badge">
@@ -464,23 +452,21 @@ footer { padding: 28px 0; color: var(--steel-dim); font-family: var(--mono); fon
 
             <!-- SOLIDWORKS Sustainability Associate -->
             <div class="research-card dwg-frame">
-
                 <div class="cert-head">
                     <div class="cert-info">
                         <h3>SOLIDWORKS Sustainability Associate</h3>
                         <p>Issued December 2026. Credential ID: C-5HPNKA3VWU</p>
                         <div class="research-links">
-                    <a href="https://cv.virtualtester.com/qr/?b=SLDWRKS&i=C-5HPNKA3VWU" class="research-link" target="_blank" rel="noopener noreferrer">Verify Certificate →</a>
-
-                    <a href="certificates/cswsa.png" class="research-link"
-                       onclick="openCertificate(event, this, 'SOLIDWORKS Sustainability Associate')">View Certificate Image →</a>
-                </div>
+                            <a href="https://cv.virtualtester.com/qr/?b=SLDWRKS&i=C-5HPNKA3VWU" class="research-link" target="_blank" rel="noopener noreferrer">Verify Certificate →</a>
+                            <a href="certificates/cswsa.png" class="research-link"
+                               onclick="openCertificate(event, this, 'SOLIDWORKS Sustainability Associate')">View Certificate Image →</a>
+                        </div>
                         <div class="tags">
-                    <span class="tag">SolidWorks</span>
-                    <span class="tag">Sustainability</span>
-                    <span class="tag">Life Cycle Assessment</span>
-                    <span class="tag">Dassault Systèmes</span>
-                </div>
+                            <span class="tag">SolidWorks</span>
+                            <span class="tag">Sustainability</span>
+                            <span class="tag">Life Cycle Assessment</span>
+                            <span class="tag">Dassault Systèmes</span>
+                        </div>
                     </div>
                     <div class="cert-badge">
                         <img src="certificates/cswsa-badge.png" alt="SOLIDWORKS Sustainability Associate certification badge">
@@ -490,23 +476,21 @@ footer { padding: 28px 0; color: var(--steel-dim); font-family: var(--mono); fon
 
             <!-- SOLIDWORKS Additive Manufacturing Associate -->
             <div class="research-card dwg-frame">
-
                 <div class="cert-head">
                     <div class="cert-info">
                         <h3>SOLIDWORKS Additive Manufacturing Associate</h3>
                         <p>Issued December 2026. Credential ID: C-NX6RK3LHSQ</p>
                         <div class="research-links">
-                    <a href="https://cv.virtualtester.com/qr/?b=SLDWRKS&i=C-NX6RK3LHSQ" class="research-link" target="_blank" rel="noopener noreferrer">Verify Certificate →</a>
-
-                    <a href="certificates/cswama.png" class="research-link"
-                       onclick="openCertificate(event, this, 'SOLIDWORKS Additive Manufacturing Associate')">View Certificate Image →</a>
-                </div>
+                            <a href="https://cv.virtualtester.com/qr/?b=SLDWRKS&i=C-NX6RK3LHSQ" class="research-link" target="_blank" rel="noopener noreferrer">Verify Certificate →</a>
+                            <a href="certificates/cswama.png" class="research-link"
+                               onclick="openCertificate(event, this, 'SOLIDWORKS Additive Manufacturing Associate')">View Certificate Image →</a>
+                        </div>
                         <div class="tags">
-                    <span class="tag">SolidWorks</span>
-                    <span class="tag">Additive Manufacturing</span>
-                    <span class="tag">3D Printing</span>
-                    <span class="tag">Dassault Systèmes</span>
-                </div>
+                            <span class="tag">SolidWorks</span>
+                            <span class="tag">Additive Manufacturing</span>
+                            <span class="tag">3D Printing</span>
+                            <span class="tag">Dassault Systèmes</span>
+                        </div>
                     </div>
                     <div class="cert-badge">
                         <img src="certificates/cswama-badge.png" alt="SOLIDWORKS Additive Manufacturing Associate certification badge">
@@ -858,24 +842,25 @@ footer { padding: 28px 0; color: var(--steel-dim); font-family: var(--mono); fon
                 <p>MIST Blitz Formula Student Team</p>
             </div>
 
+            <!-- FSCC files are in the capital-C "Certificates" folder -->
             <div class="achievement-card">
                 <h3>Leading Team</h3>
                 <p>Formula Student Combustion China 2025</p>
-                <a href="certificates/fscc-2025-leading-team.jpg" class="achievement-link"
+                <a href="Certificates/fscc-2025-leading-team.jpg" class="achievement-link"
                    onclick="openCertificate(event, this, 'Leading Team — Formula Student Combustion China 2025')">View Certificate →</a>
             </div>
 
             <div class="achievement-card">
                 <h3>Best Presentation Performance</h3>
                 <p>Formula Student Combustion China 2025</p>
-                <a href="certificates/fscc-2025-presentation.jpg" class="achievement-link"
+                <a href="Certificates/fscc-2025-presentation.jpg" class="achievement-link"
                    onclick="openCertificate(event, this, 'Best Presentation Performance — Formula Student Combustion China 2025')">View Certificate →</a>
             </div>
 
             <div class="achievement-card">
                 <h3>National Third Prize</h3>
                 <p>Formula Student Combustion China 2025</p>
-                <a href="certificates/fscc-2025-national-third-prize.jpg" class="achievement-link"
+                <a href="Certificates/fscc-2025-national-third-prize.jpg" class="achievement-link"
                    onclick="openCertificate(event, this, 'National Third Prize — Formula Student Combustion China 2025')">View Certificate →</a>
             </div>
 
@@ -985,7 +970,7 @@ footer { padding: 28px 0; color: var(--steel-dim); font-family: var(--mono); fon
     </div>
 </section>
 
-<!-- ================= RESEARCH ================= -->
+<!-- ================= RESEARCH & PUBLICATIONS ================= -->
 <section id="research">
     <div class="container">
         <div class="sheet-tag">Sheet 07 <span>/ 08 — Research &amp; Publications</span></div>
@@ -1228,6 +1213,26 @@ document.getElementById('caseStudyModal').addEventListener('click', function (ev
 
 
 /* ---------- CERTIFICATE POPUP ---------- */
+
+/* Builds a list of likely paths: tries the original first, then the other
+   folder case (certificates / Certificates) and common image extensions. */
+function certificateCandidates(path) {
+    const match = path.match(/^(certificates|Certificates)\/(.+?)(\.[A-Za-z0-9]+)?$/);
+    if (!match) return [path];
+
+    const folder = match[1];
+    const base = match[2];
+    const ext = match[3] || '';
+
+    const folders = [folder, folder === 'certificates' ? 'Certificates' : 'certificates'];
+    const exts = [ext, '.jpg', '.jpeg', '.png', '.JPG', '.JPEG', '.PNG']
+        .filter((value, index, list) => value && list.indexOf(value) === index);
+
+    const list = [];
+    folders.forEach(f => exts.forEach(e => list.push(f + '/' + base + e)));
+    return list;
+}
+
 function openCertificate(event, link, title) {
     event.preventDefault();
 
@@ -1235,9 +1240,23 @@ function openCertificate(event, link, title) {
     const image = document.getElementById('certImage');
     const caption = document.getElementById('certCaption');
 
-    image.src = link.getAttribute('href');
-    image.alt = title;
+    const candidates = certificateCandidates(link.getAttribute('href'));
+    let attempt = 0;
+
+    image.onerror = function () {
+        attempt++;
+        if (attempt < candidates.length) {
+            image.src = candidates[attempt];
+        } else {
+            image.onerror = null;
+            image.removeAttribute('src');
+            caption.textContent = title + ' — image not found (check the file name in GitHub)';
+        }
+    };
+
     caption.textContent = title;
+    image.alt = title;
+    image.src = candidates[0];
 
     modal.classList.add('active');
     document.body.classList.add('modal-open');
@@ -1247,6 +1266,7 @@ function closeCertificate() {
     const modal = document.getElementById('certModal');
     const image = document.getElementById('certImage');
 
+    image.onerror = null;
     modal.classList.remove('active');
     image.removeAttribute('src');
     document.body.classList.remove('modal-open');
